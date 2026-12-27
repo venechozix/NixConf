@@ -18,6 +18,7 @@
         extraCompatPackages = with pkgs; [
           proton-ge-bin
         ];
+        extraPackages = with pkgs; [ winetricks ffmpeg icoextract ];
         protontricks.enable = true;
       };
 
