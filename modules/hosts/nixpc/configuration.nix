@@ -46,7 +46,7 @@
         "flakes"
       ];
 
-      custom.cursor.theme = "jeanne-cursor-1" ;
+      custom.cursor.theme = "MordredArmor-cursor" ;
       custom.cursor.size = 42;
 
       services.hardware.openrgb.enable = true;
