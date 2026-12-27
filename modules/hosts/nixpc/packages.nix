@@ -68,6 +68,8 @@
 
         thunar
 
+        ffmpeg
+
         teamspeak6-client
         zip
         unzip
