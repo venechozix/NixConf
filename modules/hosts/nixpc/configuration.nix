@@ -47,7 +47,7 @@
       ];
 
       custom.cursor.theme = "Nero1" ;
-      custom.cursor.size = 42;
+      custom.cursor.size = 52;
 
       services.hardware.openrgb.enable = true;
 
