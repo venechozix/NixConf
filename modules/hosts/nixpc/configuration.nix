@@ -46,7 +46,7 @@
         "flakes"
       ];
 
-      custom.cursor.theme = "MordredArmor-cursor" ;
+      custom.cursor.theme = "Nero1" ;
       custom.cursor.size = 42;
 
       services.hardware.openrgb.enable = true;
