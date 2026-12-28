@@ -18,6 +18,8 @@
         ];
       };
 
+      services.lact.enable = true;
+
       nixpkgs.overlays = [ inputs.helium-flake.overlays.default ];
 
       nixpkgs.config.permittedInsecurePackages = [
@@ -77,8 +79,6 @@
         unrar
         p7zip
         pavucontrol
-
-        lact
 
         droidcam
         openvpn3
