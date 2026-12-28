@@ -78,6 +78,8 @@
         p7zip
         pavucontrol
 
+        lact
+
         droidcam
         openvpn3
         openvpn
