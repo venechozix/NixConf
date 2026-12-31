@@ -101,6 +101,8 @@
         wireshark
         imhex
 
+        strawberry
+
         openfortivpn
 
         inputs.limusic.packages."${stdenv.hostPlatform.system}".default
