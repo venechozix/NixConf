@@ -103,6 +103,8 @@
 
         strawberry
 
+        brave
+
         openfortivpn
 
         inputs.limusic.packages."${stdenv.hostPlatform.system}".default
